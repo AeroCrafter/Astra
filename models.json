@@ -1,0 +1,422 @@
+[
+  {
+    "name": "tts/config.json",
+    "url": "https://huggingface.co/mlx-community/Qwen3-TTS-12Hz-0.6B-CustomVoice-8bit/resolve/049ef77fe8816b536193c0c25f9a214d17921282/config.json",
+    "bytes": 6058,
+    "digest": "f41acc3813e68cfa5e683412db8baeb97dbd5c29"
+  },
+  {
+    "name": "tts/generation_config.json",
+    "url": "https://huggingface.co/mlx-community/Qwen3-TTS-12Hz-0.6B-CustomVoice-8bit/resolve/049ef77fe8816b536193c0c25f9a214d17921282/generation_config.json",
+    "bytes": 245,
+    "digest": "1872b16d4535564abf2db5d6debe6cddd82b7f2e"
+  },
+  {
+    "name": "tts/merges.txt",
+    "url": "https://huggingface.co/mlx-community/Qwen3-TTS-12Hz-0.6B-CustomVoice-8bit/resolve/049ef77fe8816b536193c0c25f9a214d17921282/merges.txt",
+    "bytes": 1671839,
+    "digest": "20024bfe7c83998e9aeaf98a0cd6a2ce6306c2f0"
+  },
+  {
+    "name": "tts/model.safetensors",
+    "url": "https://huggingface.co/mlx-community/Qwen3-TTS-12Hz-0.6B-CustomVoice-8bit/resolve/049ef77fe8816b536193c0c25f9a214d17921282/model.safetensors",
+    "bytes": 1286743170,
+    "digest": "3bcb2c4a127e6243e81a30b7126c7865f686d3559de4f938e5d3b150c6a9560d"
+  },
+  {
+    "name": "tts/model.safetensors.index.json",
+    "url": "https://huggingface.co/mlx-community/Qwen3-TTS-12Hz-0.6B-CustomVoice-8bit/resolve/049ef77fe8816b536193c0c25f9a214d17921282/model.safetensors.index.json",
+    "bytes": 71447,
+    "digest": "052700b2b4b0904b445ed8167fbeb47826f07f25"
+  },
+  {
+    "name": "tts/preprocessor_config.json",
+    "url": "https://huggingface.co/mlx-community/Qwen3-TTS-12Hz-0.6B-CustomVoice-8bit/resolve/049ef77fe8816b536193c0c25f9a214d17921282/preprocessor_config.json",
+    "bytes": 127,
+    "digest": "0525dd953bb9241912f7147666f0d535165d5d4f"
+  },
+  {
+    "name": "tts/speech_tokenizer/config.json",
+    "url": "https://huggingface.co/mlx-community/Qwen3-TTS-12Hz-0.6B-CustomVoice-8bit/resolve/049ef77fe8816b536193c0c25f9a214d17921282/speech_tokenizer/config.json",
+    "bytes": 2336,
+    "digest": "06cc8dc4c5ec8a1929086b71b98c313020d9268b"
+  },
+  {
+    "name": "tts/speech_tokenizer/configuration.json",
+    "url": "https://huggingface.co/mlx-community/Qwen3-TTS-12Hz-0.6B-CustomVoice-8bit/resolve/049ef77fe8816b536193c0c25f9a214d17921282/speech_tokenizer/configuration.json",
+    "bytes": 76,
+    "digest": "ab58e2eaf53cd14a1a2a7527d9261ceea93a24cd"
+  },
+  {
+    "name": "tts/speech_tokenizer/model.safetensors",
+    "url": "https://huggingface.co/mlx-community/Qwen3-TTS-12Hz-0.6B-CustomVoice-8bit/resolve/049ef77fe8816b536193c0c25f9a214d17921282/speech_tokenizer/model.safetensors",
+    "bytes": 682293092,
+    "digest": "836b7b357f5ea43e889936a3709af68dfe3751881acefe4ecf0dbd30ba571258"
+  },
+  {
+    "name": "tts/speech_tokenizer/preprocessor_config.json",
+    "url": "https://huggingface.co/mlx-community/Qwen3-TTS-12Hz-0.6B-CustomVoice-8bit/resolve/049ef77fe8816b536193c0c25f9a214d17921282/speech_tokenizer/preprocessor_config.json",
+    "bytes": 234,
+    "digest": "ba40914f4f49ab98a8ca545d4892ef7291a39592"
+  },
+  {
+    "name": "tts/tokenizer_config.json",
+    "url": "https://huggingface.co/mlx-community/Qwen3-TTS-12Hz-0.6B-CustomVoice-8bit/resolve/049ef77fe8816b536193c0c25f9a214d17921282/tokenizer_config.json",
+    "bytes": 7344,
+    "digest": "6ff9fd60cc623bb54bbd603cbd418c97a11528d7"
+  },
+  {
+    "name": "tts/vocab.json",
+    "url": "https://huggingface.co/mlx-community/Qwen3-TTS-12Hz-0.6B-CustomVoice-8bit/resolve/049ef77fe8816b536193c0c25f9a214d17921282/vocab.json",
+    "bytes": 2776833,
+    "digest": "4783fe10ac3adce15ac8f358ef5462739852c569"
+  },
+  {
+    "name": "image/text_encoder/0.safetensors",
+    "url": "https://huggingface.co/mflux-community/z-image-turbo-mflux-q6/resolve/d7afd5957de989f71b51108a70cb764ad2c2166c/text_encoder/0.safetensors",
+    "bytes": 2141676614,
+    "digest": "8c3645149d0184828f00997af271c3f8ead17d5bb36db742430152e57680a9ae"
+  },
+  {
+    "name": "image/text_encoder/1.safetensors",
+    "url": "https://huggingface.co/mflux-community/z-image-turbo-mflux-q6/resolve/d7afd5957de989f71b51108a70cb764ad2c2166c/text_encoder/1.safetensors",
+    "bytes": 1126908653,
+    "digest": "c0f6546d2dd5b8b1cd64ffbb3d9546b38bb7b6493d401d39cabf2e492636e522"
+  },
+  {
+    "name": "image/text_encoder/model.safetensors.index.json",
+    "url": "https://huggingface.co/mflux-community/z-image-turbo-mflux-q6/resolve/d7afd5957de989f71b51108a70cb764ad2c2166c/text_encoder/model.safetensors.index.json",
+    "bytes": 51332,
+    "digest": "f0e7d90a30320e90845ccd4c1ad88bdbdf6df048"
+  },
+  {
+    "name": "image/tokenizer/chat_template.jinja",
+    "url": "https://huggingface.co/mflux-community/z-image-turbo-mflux-q6/resolve/d7afd5957de989f71b51108a70cb764ad2c2166c/tokenizer/chat_template.jinja",
+    "bytes": 4168,
+    "digest": "01be9b307daa2d425f7c168c9fb145a286e0afb4"
+  },
+  {
+    "name": "image/tokenizer/tokenizer.json",
+    "url": "https://huggingface.co/mflux-community/z-image-turbo-mflux-q6/resolve/d7afd5957de989f71b51108a70cb764ad2c2166c/tokenizer/tokenizer.json",
+    "bytes": 11422650,
+    "digest": "be75606093db2094d7cd20f3c2f385c212750648bd6ea4fb2bf507a6a4c55506"
+  },
+  {
+    "name": "image/tokenizer/tokenizer_config.json",
+    "url": "https://huggingface.co/mflux-community/z-image-turbo-mflux-q6/resolve/d7afd5957de989f71b51108a70cb764ad2c2166c/tokenizer/tokenizer_config.json",
+    "bytes": 692,
+    "digest": "9a87e3822403fb40a9524bb75edb66c6f0585750"
+  },
+  {
+    "name": "image/transformer/0.safetensors",
+    "url": "https://huggingface.co/mflux-community/z-image-turbo-mflux-q6/resolve/d7afd5957de989f71b51108a70cb764ad2c2166c/transformer/0.safetensors",
+    "bytes": 2141499805,
+    "digest": "a06660f3066df50a1bc003c274a5230df19aeeb84b306ad4e81a8b317e8fe71a"
+  },
+  {
+    "name": "image/transformer/1.safetensors",
+    "url": "https://huggingface.co/mflux-community/z-image-turbo-mflux-q6/resolve/d7afd5957de989f71b51108a70cb764ad2c2166c/transformer/1.safetensors",
+    "bytes": 2137553315,
+    "digest": "cc2814ebbb30d1f68ee1e0a722030ff6b1a19c8ffbce6c5cc3818982085946b4"
+  },
+  {
+    "name": "image/transformer/2.safetensors",
+    "url": "https://huggingface.co/mflux-community/z-image-turbo-mflux-q6/resolve/d7afd5957de989f71b51108a70cb764ad2c2166c/transformer/2.safetensors",
+    "bytes": 723167574,
+    "digest": "e6ccd8afcc941a763813a0d060cc467323b96cf4d53ba53d6ce10008988c58f0"
+  },
+  {
+    "name": "image/transformer/model.safetensors.index.json",
+    "url": "https://huggingface.co/mflux-community/z-image-turbo-mflux-q6/resolve/d7afd5957de989f71b51108a70cb764ad2c2166c/transformer/model.safetensors.index.json",
+    "bytes": 61606,
+    "digest": "1705d3b6f04ea4f925af5a8c22f319754dae5913"
+  },
+  {
+    "name": "image/vae/0.safetensors",
+    "url": "https://huggingface.co/mflux-community/z-image-turbo-mflux-q6/resolve/d7afd5957de989f71b51108a70cb764ad2c2166c/vae/0.safetensors",
+    "bytes": 165178465,
+    "digest": "140cd03f6f46691faa4ba045c28fbba7d99019f8719aa8f8e9a4e6d1b73f4000"
+  },
+  {
+    "name": "image/vae/model.safetensors.index.json",
+    "url": "https://huggingface.co/mflux-community/z-image-turbo-mflux-q6/resolve/d7afd5957de989f71b51108a70cb764ad2c2166c/vae/model.safetensors.index.json",
+    "bytes": 17378,
+    "digest": "8e165a53137396d2ea83b00ee2a9a526c32af845"
+  },
+  {
+    "name": "gemma/added_tokens.json",
+    "url": "https://huggingface.co/mlx-community/gemma-3-12b-it-4bit/resolve/86cc6a8dedbc456dd0e4af01a9d09f396f77e558/added_tokens.json",
+    "bytes": 35,
+    "digest": "e17bde03d42feda32d1abfca6d3b598b9a020df7"
+  },
+  {
+    "name": "gemma/chat_template.json",
+    "url": "https://huggingface.co/mlx-community/gemma-3-12b-it-4bit/resolve/86cc6a8dedbc456dd0e4af01a9d09f396f77e558/chat_template.json",
+    "bytes": 1615,
+    "digest": "719b0cd0d7a373a400b0c119ee0e051f41ea88d9"
+  },
+  {
+    "name": "gemma/config.json",
+    "url": "https://huggingface.co/mlx-community/gemma-3-12b-it-4bit/resolve/86cc6a8dedbc456dd0e4af01a9d09f396f77e558/config.json",
+    "bytes": 1141,
+    "digest": "265a24198dc17dda6aae03afd99ad21d68e9c87a"
+  },
+  {
+    "name": "gemma/generation_config.json",
+    "url": "https://huggingface.co/mlx-community/gemma-3-12b-it-4bit/resolve/86cc6a8dedbc456dd0e4af01a9d09f396f77e558/generation_config.json",
+    "bytes": 192,
+    "digest": "f60a6730afb98517298b478873c3e7a250442fcc"
+  },
+  {
+    "name": "gemma/model-00001-of-00002.safetensors",
+    "url": "https://huggingface.co/mlx-community/gemma-3-12b-it-4bit/resolve/86cc6a8dedbc456dd0e4af01a9d09f396f77e558/model-00001-of-00002.safetensors",
+    "bytes": 5367455313,
+    "digest": "995cbd05b7bfd8f5ab5307b476eb5496b5ec3f5256a9dd26366236ce8816c93f"
+  },
+  {
+    "name": "gemma/model-00002-of-00002.safetensors",
+    "url": "https://huggingface.co/mlx-community/gemma-3-12b-it-4bit/resolve/86cc6a8dedbc456dd0e4af01a9d09f396f77e558/model-00002-of-00002.safetensors",
+    "bytes": 2661219935,
+    "digest": "8b7af7eb5ff32109fc65cbcd0af5b8016ac0de46df17f40705f043f899495333"
+  },
+  {
+    "name": "gemma/model.safetensors.index.json",
+    "url": "https://huggingface.co/mlx-community/gemma-3-12b-it-4bit/resolve/86cc6a8dedbc456dd0e4af01a9d09f396f77e558/model.safetensors.index.json",
+    "bytes": 108605,
+    "digest": "c5eb054c21efb5496f4623aeb619a750c9ed9357"
+  },
+  {
+    "name": "gemma/preprocessor_config.json",
+    "url": "https://huggingface.co/mlx-community/gemma-3-12b-it-4bit/resolve/86cc6a8dedbc456dd0e4af01a9d09f396f77e558/preprocessor_config.json",
+    "bytes": 570,
+    "digest": "b1e00fc184f61b698181821169c6374cd5813e5c"
+  },
+  {
+    "name": "gemma/processor_config.json",
+    "url": "https://huggingface.co/mlx-community/gemma-3-12b-it-4bit/resolve/86cc6a8dedbc456dd0e4af01a9d09f396f77e558/processor_config.json",
+    "bytes": 70,
+    "digest": "453c7966d4b5d0b4a317c585989f64c58c2a6bf0"
+  },
+  {
+    "name": "gemma/special_tokens_map.json",
+    "url": "https://huggingface.co/mlx-community/gemma-3-12b-it-4bit/resolve/86cc6a8dedbc456dd0e4af01a9d09f396f77e558/special_tokens_map.json",
+    "bytes": 662,
+    "digest": "1a6193244714d3d78be48666cb02cdbfac62ad86"
+  },
+  {
+    "name": "gemma/tokenizer.json",
+    "url": "https://huggingface.co/mlx-community/gemma-3-12b-it-4bit/resolve/86cc6a8dedbc456dd0e4af01a9d09f396f77e558/tokenizer.json",
+    "bytes": 33384568,
+    "digest": "4667f2089529e8e7657cfb6d1c19910ae71ff5f28aa7ab2ff2763330affad795"
+  },
+  {
+    "name": "gemma/tokenizer.model",
+    "url": "https://huggingface.co/mlx-community/gemma-3-12b-it-4bit/resolve/86cc6a8dedbc456dd0e4af01a9d09f396f77e558/tokenizer.model",
+    "bytes": 4689074,
+    "digest": "1299c11d7cf632ef3b4e11937501358ada021bbdf7c47638d13c0ee982f2e79c"
+  },
+  {
+    "name": "gemma/tokenizer_config.json",
+    "url": "https://huggingface.co/mlx-community/gemma-3-12b-it-4bit/resolve/86cc6a8dedbc456dd0e4af01a9d09f396f77e558/tokenizer_config.json",
+    "bytes": 1157007,
+    "digest": "c4748060f36c42626828bf029e03a47beebbd65e"
+  },
+  {
+    "name": "video/LICENSE",
+    "url": "https://huggingface.co/dgrauet/ltx-2.3-mlx-q4/resolve/f306259444116d71927188af2fbbf7fdc1a8089a/LICENSE",
+    "bytes": 19197,
+    "digest": "283c3946d0a8060f3e6cd99dbc5e3a4062a15935"
+  },
+  {
+    "name": "video/audio_vae.safetensors",
+    "url": "https://huggingface.co/dgrauet/ltx-2.3-mlx-q4/resolve/f306259444116d71927188af2fbbf7fdc1a8089a/audio_vae.safetensors",
+    "bytes": 106509048,
+    "digest": "442119db8eaf976f83a105cc8c5f2c930e0f625062f9776b10adcdb7bc96c416"
+  },
+  {
+    "name": "video/config.json",
+    "url": "https://huggingface.co/dgrauet/ltx-2.3-mlx-q4/resolve/f306259444116d71927188af2fbbf7fdc1a8089a/config.json",
+    "bytes": 951,
+    "digest": "9d926f4e17502b5ceacac6e7069231f8d616b14c"
+  },
+  {
+    "name": "video/connector.safetensors",
+    "url": "https://huggingface.co/dgrauet/ltx-2.3-mlx-q4/resolve/f306259444116d71927188af2fbbf7fdc1a8089a/connector.safetensors",
+    "bytes": 6344495512,
+    "digest": "5885c2bd7af4e761b3257cf5b17bc1fdb2d187cea3ca520ea723b6a129b7029f"
+  },
+  {
+    "name": "video/embedded_config.json",
+    "url": "https://huggingface.co/dgrauet/ltx-2.3-mlx-q4/resolve/f306259444116d71927188af2fbbf7fdc1a8089a/embedded_config.json",
+    "bytes": 7234,
+    "digest": "20f47c4ac3af471e3623d13fb2cb5b45b97ecfa4"
+  },
+  {
+    "name": "video/quantize_config.json",
+    "url": "https://huggingface.co/dgrauet/ltx-2.3-mlx-q4/resolve/f306259444116d71927188af2fbbf7fdc1a8089a/quantize_config.json",
+    "bytes": 100,
+    "digest": "53bf35f5277aa3393248453b8343083a2f86aee5"
+  },
+  {
+    "name": "video/spatial_upscaler_x2_v1_1.safetensors",
+    "url": "https://huggingface.co/dgrauet/ltx-2.3-mlx-q4/resolve/f306259444116d71927188af2fbbf7fdc1a8089a/spatial_upscaler_x2_v1_1.safetensors",
+    "bytes": 995745061,
+    "digest": "755f69dcb8a3f9589045925eb4a2237e9969f9c026a016393bc395e65ebd5788"
+  },
+  {
+    "name": "video/spatial_upscaler_x2_v1_1_config.json",
+    "url": "https://huggingface.co/dgrauet/ltx-2.3-mlx-q4/resolve/f306259444116d71927188af2fbbf7fdc1a8089a/spatial_upscaler_x2_v1_1_config.json",
+    "bytes": 275,
+    "digest": "b36a7304dd0e3cbc4afc3bad766ab5a897759238"
+  },
+  {
+    "name": "video/split_model.json",
+    "url": "https://huggingface.co/dgrauet/ltx-2.3-mlx-q4/resolve/f306259444116d71927188af2fbbf7fdc1a8089a/split_model.json",
+    "bytes": 1893,
+    "digest": "a60c85e2cb19e7b366740484a43afa4a6c65e3f2"
+  },
+  {
+    "name": "video/transformer-distilled-1.1.safetensors",
+    "url": "https://huggingface.co/dgrauet/ltx-2.3-mlx-q4/resolve/f306259444116d71927188af2fbbf7fdc1a8089a/transformer-distilled-1.1.safetensors",
+    "bytes": 11322002285,
+    "digest": "a78f67e1c9bf3c171b8c043721cdb7cbf72ff2a1fc8a5021769ca622f506b890"
+  },
+  {
+    "name": "video/vae_decoder.safetensors",
+    "url": "https://huggingface.co/dgrauet/ltx-2.3-mlx-q4/resolve/f306259444116d71927188af2fbbf7fdc1a8089a/vae_decoder.safetensors",
+    "bytes": 814349531,
+    "digest": "f404026fe0b59418eaec4a3fcdc474125c798f0b787dc390f6eb4e79934d4160"
+  },
+  {
+    "name": "video/vae_encoder.safetensors",
+    "url": "https://huggingface.co/dgrauet/ltx-2.3-mlx-q4/resolve/f306259444116d71927188af2fbbf7fdc1a8089a/vae_encoder.safetensors",
+    "bytes": 637885319,
+    "digest": "1512f5ef8387901db0baecb328690676e2667ddf2b63e28f8e6645188c1a8c06"
+  },
+  {
+    "name": "video/vocoder.safetensors",
+    "url": "https://huggingface.co/dgrauet/ltx-2.3-mlx-q4/resolve/f306259444116d71927188af2fbbf7fdc1a8089a/vocoder.safetensors",
+    "bytes": 258313851,
+    "digest": "410cee86c14f76956bf487d153211ef15050fe8bf51f86d47a1d27ca6e3ba287"
+  },
+  {
+    "name": "music/LICENSE",
+    "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash/resolve/24af681c6be59f85cca8213a898de2e0b854ea04/LICENSE",
+    "bytes": 14145,
+    "digest": "4ea9ab62f103705c740649634144bb37dbcfd033"
+  },
+  {
+    "name": "music/LICENSE-APACHE-2.0.txt",
+    "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash/resolve/24af681c6be59f85cca8213a898de2e0b854ea04/LICENSE-APACHE-2.0.txt",
+    "bytes": 11358,
+    "digest": "d645695673349e3947e8e5ae42332d0ac3164cd7"
+  },
+  {
+    "name": "music/config.json",
+    "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash/resolve/24af681c6be59f85cca8213a898de2e0b854ea04/config.json",
+    "bytes": 1304,
+    "digest": "89a6435b8409dbfe68b4975e79bfa0c2622bb127"
+  },
+  {
+    "name": "music/decoder/config.json",
+    "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash/resolve/24af681c6be59f85cca8213a898de2e0b854ea04/decoder/config.json",
+    "bytes": 144,
+    "digest": "b3663dca2e9ad1a70c56600c5ed70e7507fe1fb7"
+  },
+  {
+    "name": "music/decoder/weights.safetensors",
+    "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash/resolve/24af681c6be59f85cca8213a898de2e0b854ea04/decoder/weights.safetensors",
+    "bytes": 724341928,
+    "digest": "e36eb8810b8eb80ab82de01996c911a3633eeb4b7ddb0c54c7ca469219790d77"
+  },
+  {
+    "name": "music/dit/config.json",
+    "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash/resolve/24af681c6be59f85cca8213a898de2e0b854ea04/dit/config.json",
+    "bytes": 2580,
+    "digest": "4c90aef41a8641daaf941dd71bc6654818bd0d93"
+  },
+  {
+    "name": "music/dit/tokenizer/merges.txt",
+    "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash/resolve/24af681c6be59f85cca8213a898de2e0b854ea04/dit/tokenizer/merges.txt",
+    "bytes": 3353259,
+    "digest": "a494e019ca1502219fd0128658b979e5f05ae8e8"
+  },
+  {
+    "name": "music/dit/tokenizer/tokenizer.json",
+    "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash/resolve/24af681c6be59f85cca8213a898de2e0b854ea04/dit/tokenizer/tokenizer.json",
+    "bytes": 12807982,
+    "digest": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42"
+  },
+  {
+    "name": "music/dit/tokenizer/tokenizer_config.json",
+    "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash/resolve/24af681c6be59f85cca8213a898de2e0b854ea04/dit/tokenizer/tokenizer_config.json",
+    "bytes": 16709,
+    "digest": "fae3ce993e07c092ad024dde45e592379fde91bb"
+  },
+  {
+    "name": "music/dit/tokenizer/vocab.json",
+    "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash/resolve/24af681c6be59f85cca8213a898de2e0b854ea04/dit/tokenizer/vocab.json",
+    "bytes": 6722759,
+    "digest": "0aa0ce0658d60ac4a5d609f4eadb0e8e43514176"
+  },
+  {
+    "name": "music/dit/weights.safetensors",
+    "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash/resolve/24af681c6be59f85cca8213a898de2e0b854ea04/dit/weights.safetensors",
+    "bytes": 5875962576,
+    "digest": "338b34787ac0dd4b35310de62f6025bd0a1fd4a33e89daf0aa602cc2f1252db9"
+  },
+  {
+    "name": "music/lm/chat_template.jinja",
+    "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash/resolve/24af681c6be59f85cca8213a898de2e0b854ea04/lm/chat_template.jinja",
+    "bytes": 7755,
+    "digest": "0ef09f214eaa6d9bca297988afc1454b5827b2c7"
+  },
+  {
+    "name": "music/lm/config.json",
+    "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash/resolve/24af681c6be59f85cca8213a898de2e0b854ea04/lm/config.json",
+    "bytes": 2671,
+    "digest": "4c53a47c4a3270b951241d7ad3791b70264e06bd"
+  },
+  {
+    "name": "music/lm/loop/config.json",
+    "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash/resolve/24af681c6be59f85cca8213a898de2e0b854ea04/lm/loop/config.json",
+    "bytes": 105,
+    "digest": "d10d3adcb9294f326674211774561e873c45e861"
+  },
+  {
+    "name": "music/lm/loop/weights.safetensors",
+    "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash/resolve/24af681c6be59f85cca8213a898de2e0b854ea04/lm/loop/weights.safetensors",
+    "bytes": 8397032,
+    "digest": "c89242cc2f040dc5c845f7c200cc2eb699a5158362968727b1d09ee0beb42c75"
+  },
+  {
+    "name": "music/lm/model.safetensors",
+    "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash/resolve/24af681c6be59f85cca8213a898de2e0b854ea04/lm/model.safetensors",
+    "bytes": 3896914424,
+    "digest": "f0349b60748138c2fb4cfade8c14ef9bfb6cb42336664b50470fef64fd213f88"
+  },
+  {
+    "name": "music/lm/preprocessor_config.json",
+    "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash/resolve/24af681c6be59f85cca8213a898de2e0b854ea04/lm/preprocessor_config.json",
+    "bytes": 390,
+    "digest": "2ea84a437d448ff71b08df68fdd949d5cc4ebb64"
+  },
+  {
+    "name": "music/lm/processor_config.json",
+    "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash/resolve/24af681c6be59f85cca8213a898de2e0b854ea04/lm/processor_config.json",
+    "bytes": 1192,
+    "digest": "4498e844510b82e4f7ae9cf8490b3058c34e96df"
+  },
+  {
+    "name": "music/lm/tokenizer.json",
+    "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash/resolve/24af681c6be59f85cca8213a898de2e0b854ea04/lm/tokenizer.json",
+    "bytes": 26084173,
+    "digest": "180dc437638af067d84fa6fc44cc14a0073785b6451684dd2a0c25115b4814e9"
+  },
+  {
+    "name": "music/lm/tokenizer_config.json",
+    "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash/resolve/24af681c6be59f85cca8213a898de2e0b854ea04/lm/tokenizer_config.json",
+    "bytes": 1167,
+    "digest": "7e83666efc127b1b3af6a980a0d775562238ebe7"
+  }
+]

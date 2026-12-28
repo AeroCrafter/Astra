@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="/favicon.ico" />
+    <title>Astra</title>
+    <link href="/app.css" rel="stylesheet" />
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <div id="shell">
+      <aside id="sidebar">
+        <div class="bar">
+          <div class="identity">
+            <svg width="25" height="25" viewBox="0 0 32 32" aria-hidden="true">
+              <path
+                fill="currentColor"
+                d="M16 0C17 11 21 15 32 16C21 17 17 21 16 32C15 21 11 17 0 16C11 15 15 11 16 0Z"
+              /></svg
+            >Astra
+          </div>
+          <button data-act="new" title="New chat" data-i="new" aria-label="New chat"></button>
+        </div>
+        <nav>
+          <button data-act="new"><i data-i="plus"></i>New chat</button
+          ><button data-act="continue"><i data-i="history"></i>Continue a chat</button
+          ><button data-act="search"><i data-i="search"></i>Search</button
+          ><button data-act="memory"><i data-i="brain"></i>Memory</button
+          ><button data-act="library"><i data-i="folder"></i>Library</button>
+        </nav>
+        <div class="recent">Recent</div>
+        <div id="chats"></div>
+        <button class="preferences" data-act="settings" title="Settings (⌘,)">
+          <i data-i="settings"></i>Settings
+        </button>
+        <button class="system" data-act="computer">
+          <i data-i="cpu"></i><span><b>This Mac</b><small id="asideStatus">Connecting…</small></span
+          ><i data-i="chevron"></i>
+        </button>
+      </aside>
+      <main>
+        <header class="bar">
+          <div class="cluster">
+            <button
+              class="square"
+              data-act="panel"
+              title="Toggle sidebar"
+              aria-label="Toggle sidebar"
+              data-i="panel"
+            ></button>
+            <div id="threadName">New chat</div>
+          </div>
+          <div class="cluster">
+            <button id="manage" data-act="manage" aria-label="Chat options" title="Chat options" hidden>
+              •••</button
+            ><button id="status" data-act="computer">
+              <span class="light"></span><span id="statusText">Local</span>
+            </button>
+          </div>
+        </header>
+        <div id="scroll"><div id="dialog"></div></div>
+        <section id="entry" class="empty">
+          <div id="start">
+            <div id="brandMark" aria-hidden="true"></div>
+            <h1>What’s on your mind?</h1>
+          </div>
+          <form id="compose">
+            <div id="attached" aria-live="polite"></div>
+            <textarea
+              id="prompt"
+              rows="1"
+              maxlength="14000"
+              placeholder="Message Astra"
+              spellcheck="false"
+              aria-label="Message Astra"
+            ></textarea>
+            <div id="intent" aria-live="polite" hidden></div>
+            <div class="toolbar">
+              <div class="cluster">
+                <button
+                  type="button"
+                  class="round"
+                  data-act="attach"
+                  title="Attach files"
+                  data-i="plus"
+                  aria-label="Attach files"
+                ></button
+                ><button type="button" class="auto" data-act="computer" title="Automatic model selection">
+                  <i data-i="automatic"></i>Auto
+                </button>
+              </div>
+              <button
+                class="send round"
+                type="submit"
+                id="submit"
+                aria-label="Send"
+                title="Send"
+                data-i="up"
+                disabled
+              ></button>
+            </div>
+          </form>
+          <div class="examples">
+            <button data-example="video"><i data-i="film"></i>Make a video</button
+            ><button data-example="image"><i data-i="image"></i>Create an image</button
+            ><button data-example="audio"><i data-i="sound"></i>Record a voiceover</button>
+          </div>
+        </section>
+      </main>
+    </div>
+    <dialog id="sheet" aria-labelledby="sheetTitle">
+      <div class="bar">
+        <h2 id="sheetTitle"></h2>
+        <button data-act="close" data-i="close" aria-label="Close"></button>
+      </div>
+      <div id="sheetBody"></div>
+    </dialog>
+    <input
+      type="file"
+      id="add"
+      multiple
+      hidden
+      accept="image/png,image/jpeg,image/webp,video/mp4,video/quicktime,video/webm,audio/*,.txt,.md,.py,.csv,.json,.html,.js,.swift,.css,.tsx,.ts,.java,.cpp,.rs,.go,.sql,.xml,.srt"
+    />
+    <input type="file" id="import" hidden accept=".json,.jsonl,.txt,.md" />
+    <div id="dropZone" hidden>
+      <div>
+        <i data-i="plus"></i>Drop files to attach<small
+          >Images, documents, audio or video · Up to 10 files</small
+        >
+      </div>
+    </div>
+    <div id="notice" role="status" hidden></div>
+  </body>
+</html>
